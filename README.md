@@ -2,7 +2,7 @@
 
 Missing Shingle Repair & Roofing Services in Friendswood, TX
 
-Call (281) 306-5592 for missing shingle repair in Friendswood, TX
+Roof Leaking? Emergency? Contact us on (281) 306-5592
 
 Website: https://missingshinglerepairfriendswoodtx.com/
 
